@@ -3,7 +3,7 @@
 Aplicação web em fase inicial desenvolvida para gerenciar empréstimos bancários, permitindo que o banco acompanhe o histórico de crédito, parcelas e pendências dos clientes.
 
 ## 🎯 Objetivo do Projeto
-Este repositório foi criado para praticar na prática:
+Este repositório foi criado para por conceitos aprendido em prática:
 - Estruturas de dados e lógica de programação com **PHP**
 - Estilização e criação de interfaces com **HTML5 e CSS3**
 - Versionamento de código com **Git e GitHub**
