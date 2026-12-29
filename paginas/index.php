@@ -20,7 +20,7 @@
             border-radius: 8px;
             padding: 20px;
             width: 300px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            box-shadow: 0 4px 8px rgba(248, 8, 8, 0.9);
             border-left: 5px solid #e67e22; /* Laranja para em aberto */
         }
         .card.quitado {
@@ -79,6 +79,7 @@
     
     
     
+
     
 
 
