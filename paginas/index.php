@@ -10,7 +10,7 @@
     <?php
     $bancoEmprestimo = [
         [    "idEmprestimo" => "ADett5894477111saddd02",
-            "idcliente" => "000.659.874-96",
+            "idcliente" => "3266",
             "ValorTotal" => 3000,
             "DataContratacao" => "15/12/2026",
             "DataPagamento" => "todo dia 25 de cada mês",
@@ -20,7 +20,7 @@
         ],
         [
             "idEmprestimo" => "BDett58584443saddd01",
-            "idcliente" => "000.587.874-96",
+            "idcliente" => "3367",
             "ValorTotal" => 350000,
             "DataContratacao" => "15/12/2025",
             "DataPagamento" => "todo dia 20 de cada mês",
