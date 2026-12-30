@@ -4,32 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Emprestimo Bancario</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f6f9;
-            padding: 20px;
-        }
-        .paineis {
-            display: flex;
-            gap: 20px;
-            flex-wrap: wrap;
-        }
-        .card {
-            background: #ffffff;
-            border-radius: 8px;
-            padding: 20px;
-            width: 300px;
-            box-shadow: 0 4px 8px rgba(248, 8, 8, 0.9);
-            border-left: 5px solid #e67e22; /* Laranja para em aberto */
-        }
-        .card.quitado {
-            border-left-color: #2ecc71; /* Verde para quitado */
-        }
-        .status {
-            font-weight: bold;
-            margin-top: 10px;}
-    </style>
+    <link rel="stylesheet" href="/estilos/estilo1.css">
 </head>    
 <body>
 
